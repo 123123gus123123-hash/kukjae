@@ -58,6 +58,7 @@ main {
     font-size: 18px;
     transition: all .3s ease;
     cursor: pointer;
+    background-color: #fff;
 }
 
 .visual_box > button:hover {
@@ -305,6 +306,7 @@ main {
     letter-spacing: -0.5px;
     transition: all .3s ease;
     cursor: pointer;
+    background-color: #fff;
 }
 
 .benner button:hover {

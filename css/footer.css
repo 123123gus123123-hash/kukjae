@@ -1,0 +1,135 @@
+footer {
+    width: 100%;
+    position: relative;
+}
+
+.footer_wrap {
+    word-break: 100%;
+    max-width: 1920px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #002045;
+}
+
+.footer {
+    width: 1520px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.t_footer {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.l_footer {
+    width: 50%;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.f_iogo {
+    display: flex;
+    width: 200px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.f_iogo > a {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f_iogo > a > p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ddd;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info_t {
+    display: flex;
+    gap: 10px;
+}
+
+.info_t > p {
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: -0.5px;
+    color: #fff;
+}
+
+.info_t > span {
+    font-size: 16px;
+    letter-spacing: -0.5px;
+    color: #fff;
+}
+
+.r_footer {
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 0;
+}
+
+.f_menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.f_menu > p {
+    font-size: 20px;
+    letter-spacing: -0.5px;
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.f_menu > li {
+    font-size: 16px;
+    color: fff;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+}
+
+.f_menu > li:hover {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.f_ilne {
+    width: 100%;
+    height: 1px;
+    background-color: #888;
+    margin-bottom: 20px;
+}
+
+.b_footer {
+    display: flex;
+    align-items: center;
+}
+
+.b_footer span {
+    font-size: 14px;
+    color: #fff;
+    letter-spacing: -0.5px;
+}

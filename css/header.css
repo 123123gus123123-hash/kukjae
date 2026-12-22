@@ -1,0 +1,329 @@
+/* full_menu 시작 */
+.full_menu {
+    width : 100%;
+    height: 100vh;
+    position : fixed; /* 영역 고정 */
+    top : 0;
+    right : 0;
+    background-color: #fff;
+    /* 이동 현재는 오른쪽으로 완전한 이동 */
+    transform: translateX(100%);
+    /* 어떤한 기능이 몇초동안 이렇게 움직여라 */
+    transition : transform .5s ease;
+    z-index : 999; /* 레이어 순번 높을수록 위로 */
+    overflow-y: auto; /* overflow = 넘었을때 / x, y = 무슨 축이 / 어떻게?*/
+}
+
+.full_menu.active {
+    transform : translateX(0);
+}
+
+.full_header {
+    width : 100%;
+    height: 120px;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border-bottom : 1px solid #ddd; /* 라인(선)-위치 : 몇픽셀 어떤형태 무슨색 */
+}
+
+.full_logo {
+    position: absolute;
+    left : 200px;
+}
+
+.full_logo a {
+    color : #002045;
+    font-size : 28px;
+    font-weight: 700;
+}
+
+.x_btn {
+    width : 50px;
+    height: 50px;
+    position: absolute;
+    right : 200px;
+    font-size : 38px;
+    cursor : pointer;
+    transition : .3s;
+}
+
+.x_btn:hover {
+    transform : rotate(90deg); /* rotate = 회전 / 40deg 시계방향으로 40도 회전 -를 넣으면 반시계 회전  */
+    color : #258bff;
+}
+
+.full_menu_wrap {
+    width : 100%;
+    max-width : 1200px;
+    margin : 80px auto; /* 사면 얼만큼 띄어놓을건가? / auto = 정중앙 */
+}
+
+.full_menu_wrap > ul {
+    display : flex;
+    flex-direction: column;
+    gap : 10px;
+}
+
+.full_menu_item {
+    border-bottom : 1px solid #ddd;
+}
+
+.full_menu_title {
+    width : 100%;
+    height: 70px;
+    display : flex;
+    justify-content: space-between; /* 하나는 왼쪽 하나는 오른쪽 */
+    align-items: center;
+    font-size : 28px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.full_menu_title::after {
+    content : "+"; /* 컨텐츠 영역안에 텍스트를 넣으면 그 요소는 텍스트요소로 변한다. */
+    font-size : 34px;
+    transition: .3s;
+}
+
+.full_menu_title.active {
+    color : #258bff;
+}
+
+.full_menu_title.active::after {
+    transform : rotate(45deg);
+}
+
+.full_subMenu {
+    max-height : 0;
+    overflow : hidden;
+    transition: max-height .4s ease;
+}
+
+.full_subMenu.active {
+    max-height: 500px;
+}
+
+.full_subMenu > li {
+    border-top : 1px solid #f3f3f3;
+}
+
+.full_subMenu > li > a {
+    width : 100%;
+    height: 60px;
+    display : flex;
+    align-items: center;
+    padding-left : 40px;
+    font-size : 18px;
+    color : #555;
+    transition: .3s;
+}
+
+.full_subMenu > li > a:hover {
+    color : #258bff;
+    font-weight: 700;
+    padding-left : 55px;
+}
+
+/* 상단 header 시작 */
+#header {
+    width : 100%; /* 넓이 */
+    position : relative; /* 포지션 - 넓이 지정 */
+}
+
+/* 가상 div 만드는 방법 before, after로 최대 2개 가능 */
+#header::before {
+    content : "";
+    position: absolute;
+    top : 120px;
+    left : 0;
+    width : 100%;
+    height: 0;
+    background-color: #fff;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.25);
+    z-index : 5;
+    transition: height .35s ease; /* 높이를 0으로 두고 0.35s동안 지정한 높이만큼 변화 */
+}
+
+#header::after {
+    content : "";
+    position: absolute;
+    top : 120px;
+    left : 0;
+    width : 100%;
+    height: 1px;
+    background-color: #ddd;
+    opacity: 0;
+    transition: .35s;
+    z-index : 6;
+}
+
+/* 높이가 0이였던걸 헤더에 마우스가 오버되면 250px 커져라 */
+#header:hover::before {
+    height: 150px;
+}
+
+/* 회색라인이 불투명도가 0이였을때 마우스가 오버되면 100%가 되라 */
+#header:hover::after {
+    opacity: 1;
+}
+
+
+.header_wrap {
+    width : 100%;
+    max-width : 1920px; /* 최대 넓이 */
+    height: 120px; /* 높이 */
+    display : flex; /* 부모권한 */
+    margin : 0 auto; /* 영역을 가운데 정렬 */
+    justify-content: center; /* 가로 가운데 정렬 */
+    align-items: center; /* 세로 가운데 정렬 */
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.25); /* 그림자 Y, X, 흐림, 불투명도 */
+}
+
+.header {
+    width : 1520px;
+    height: 100%;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute; /* 포지션 - 위치 지정 */
+}
+
+.h_logo {
+    width: 200px;
+    height: 100px;
+    position: absolute;
+    left : 0; /* 포지션 - 위치 지정을 한 후 왼쪽으로 딱 붙이기 */
+}
+
+.h_logo > a {
+    width : 100%;
+    height: 100%;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    transition: all .3s ease; /* 프로토타입 설정 */
+}
+
+.h_logo > a > p {
+    font-size : 24px;
+    font-weight: 700;
+    color : #002045;
+    letter-spacing: -2.5%;
+}
+
+/* 프로토타입에 어떠한 변화? */
+.h_logo > a:hover > p {
+    color : #258bff;
+}
+
+.menu_wrap {
+    width : 100%;
+    height: 100px;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu_wrap > ul {
+    display : flex;
+    gap : 30px; /* 개체 사이의 여백 설정 */
+}
+
+.menu {
+    font-size : 18px;
+    letter-spacing: -5%;
+    position: relative; /* 서브메뉴가 존재할때 꼭 넣어줘야하는 기능 */
+    z-index : 20;
+}
+
+.menu > a {
+    width : 120px;
+    height: 100%;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    color : #333;
+    transition: .3s;
+}
+
+.menu:hover > a {
+    font-weight: bold; /* 폰트 굵기를 가장 굵게 */
+    color : #258bff;
+}
+
+.subMenu {
+    position: absolute;
+    top : 120px; /* 위에서 120px만큼 내리기 */
+    left : 50%; /* 왼쪽으로 50%를 밀어서 정중앙(뒤틀림있음) */
+    transform : translate(-50%, -10px); /* 정확하게 정중앙 */
+    width : 250px;
+    display : flex; /* 부모권한 + 가로로 배치 */
+    flex-direction: column; /* 세로로 배치 */
+    align-items: center;
+    opacity: 0; /* 불투명도 */
+    visibility: hidden; /* 안보이게 */
+    transition: all .35s ease;
+    z-index: 100;
+    gap : 10px;
+}
+
+.subMenu > li {
+    width : 100%;
+}
+
+.subMenu > li > a {
+    width : 100%;
+    height: 20px;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    color : #555;
+    font-size : 16px;
+    transition: .3s;
+}
+
+.subMenu > li > a:hover {
+    color : #258bff;
+    font-weight: 700;
+}
+
+#header:hover .subMenu {
+    opacity: 1;
+    visibility: visible; /* 보이게 */
+    transform: translate(-50%, 0);
+}
+
+.bar_wrap {
+    width : 50px;
+    height: 50px;
+    display : flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap : 8px;
+    position: absolute;
+    right : 0;
+    cursor : pointer;
+}
+
+.bar {
+    width : 40px;
+    height: 4px;
+    background-color: #000;
+    transition: all .3s ease;
+}
+
+.bar_wrap:hover .bar {
+    background-color: #258bff;
+}
+
+.bar_wrap:hover .bar:nth-child(1) {
+    width : 10px;
+}
+
+.bar_wrap:hover .bar:nth-child(2) {
+    width : 25px;
+}

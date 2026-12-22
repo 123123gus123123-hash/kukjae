@@ -1,0 +1,314 @@
+main {
+    width: 100%;
+}
+
+.content {
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.visual_box_wrap {
+    width: 100%;
+    display: flex;
+    background-image: url("/image/visual_box.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.visual_box {
+    width: 1520px;
+    height: 710px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.visual_box > p {
+    font-size: 60px;
+    line-height: 70px;
+    letter-spacing: -0.25px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.visual_box > span {
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: -0.5px;
+    color: #fff;
+    margin-bottom: 50px;
+}
+
+.visual_box > p > b, .visual_box > span > b {
+    font-weight: 600;
+}
+
+.visual_box > button {
+    width: 270px;
+    height: 70px;
+    color: #333;
+    font-size: 18px;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+
+.visual_box > button:hover {
+    font-weight: bold;
+    background-color: #258bff;
+    color: #fff;
+}
+
+.graph_wrap {
+    width: 1520px;
+    height: 150px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.25);
+    margin-top: -75px;
+    margin-bottom: 100px;
+}
+
+.geaph {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.small_box {
+    width: 380px;
+    height: 100%;
+    border: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: all .3s ease;
+}
+
+.small_box > span {
+    font-size: 16px;
+    letter-spacing: -0.5px;
+    color: #333;
+}
+
+.small_box > p {
+    font-size: 35px;
+    letter-spacing: -0.5px;
+    color: #002045;
+    font-weight: bold;
+}
+
+.small_box:hover {
+    background-color: #002045;
+    border: none;
+}
+
+.small_box:hover > span {
+    color: #fff;
+}
+
+.small_box:hover > p {
+    color: #fff;
+}
+
+.study_wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.study {
+    width: 1520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.study > p {
+    font-size: 50px;
+    letter-spacing: -0.25px;
+    font-weight: bold;
+    color: #002045;
+    margin-bottom: 10px;
+}
+
+.study > span {
+    font-size: 18px;
+    letter-spacing: -0.5px;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.study_box {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.box {
+    width: 480px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ddd;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+
+.box:hover {
+    border : 3px solid #002045;
+    box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.25);
+}
+
+.box_img {
+    width: 420px;
+    height: 250px;
+    margin-bottom: 50px;
+}
+
+.box_img > img {
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.box_text {
+    width: 420px;
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.box_text > p {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+}
+
+.box_text > span {
+    font-size: 16px;
+    letter-spacing: -0.5px;
+    line-height: 22px;
+}
+
+.line {
+    width: 420px;
+    height: 1px;
+    background-color: #aaa;
+    margin-bottom: 15px;
+}
+
+.date {
+    width: 420px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.date > span {
+    color: #333;
+    font-size: 16px;
+    letter-spacing: -0.5px;
+    position: absolute;
+    left: 0;
+}
+
+.date > p {
+    color: #333;
+    font-size: 20px;
+    letter-spacing: -0.5px;
+    position: absolute;
+    right: 0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.benner_wrap {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    background-color: #002045;
+    margin-bottom: 100px;
+    position: relative;
+    overflow: hidden;
+}
+
+.benner_wrap::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("/image/benner.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 16%;
+}
+
+.benner {
+    width: 1520px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.b_text > p {
+    font-size: 50px;
+    letter-spacing: -0.25px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.b_text > span {
+    font-size: 20px;
+    letter-spacing: -0.5px;
+    color: #fff;
+}
+
+.b_text > p > b, .b_text > span > b {
+    font-weight: bold;
+}
+
+.benner > button {
+    width: 250px;
+    height: 80px;
+    position: absolute;
+    right: 0;
+    font-size: 18px;
+    letter-spacing: -0.5px;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+
+.benner button:hover {
+    background-color: #258bff;
+    color: fff;
+    font-weight: bold;
+}

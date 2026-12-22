@@ -104,14 +104,14 @@ footer {
     margin-bottom: 20px;
 }
 
-.f_menu > li {
+.f_menu > a > li {
     font-size: 16px;
     letter-spacing: -0.5px;
     margin-bottom: 10px;
     color: #fff;
 }
 
-.f_menu > li:hover {
+.f_menu > a > li:hover {
     font-weight: bold;
     text-decoration: underline;
     color: #258bff;

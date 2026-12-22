@@ -307,6 +307,7 @@ main {
     transition: all .3s ease;
     cursor: pointer;
     background-color: #fff;
+    color: #333;
 }
 
 .benner button:hover {
